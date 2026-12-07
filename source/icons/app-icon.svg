@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">局域网互传</title>
+  <desc id="description">满幅橙色渐变背景，白色文件夹与相向箭头组成设备间双向传输标志。</desc>
+  <defs>
+    <linearGradient id="background" x1="160" y1="0" x2="720" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF842F"/>
+      <stop offset="0.48" stop-color="#FF6424"/>
+      <stop offset="1" stop-color="#FF4925"/>
+    </linearGradient>
+  </defs>
+  <g id="app-icon-background">
+    <path fill="url(#background)" d="M0 0h1024v1024H0z"/>
+  </g>
+  <g id="app-icon-foreground" fill="#FFFFFF">
+    <path fill-rule="evenodd" d="M230 293h153c18 0 32 8 41 23l59 97c13 22 30 30 54 30h290c22 0 39 20 35 43l-51 255c-6 33-24 58-55 58H259c-33 0-52-21-57-51l-38-380c-5-38 11-63 43-72 7-2 15-3 23-3z M444 490c11-7 25 1 25 14v54h127c39 0 67 22 84 55l47 72c5 11-3 22-13 22-4 0-7-2-10-5l-35-43c-20-21-42-21-64-21H469v54c0 14-14 20-25 11l-132-92c-10-7-10-19 0-26z"/>
+    <path d="M731 224l122 89c12 9 12 25 0 34l-115 81c-13 10-25 2-25-12v-41H605c-28 0-42 9-59 27l-13 14c-10 12-26 1-37-14l44-51c28-36 58-59 97-59h76v-55c0-13 9-20 18-13z"/>
+  </g>
+</svg>
