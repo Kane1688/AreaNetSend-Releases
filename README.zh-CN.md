@@ -9,13 +9,13 @@
 | 平台 | 下载方式或发布状态 |
 | --- | --- |
 | Android | [下载 APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-android.apk) |
-| Windows x64 | [下载安装程序](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-windows-x64.exe) |
+| Windows x64 | [标准安装包](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-windows-x64.exe) · [测试签名安装包](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-windows-x64-test-signed.exe) |
 | iPhone 和 iPad | [从 App Store 安装](https://apps.apple.com/app/id6831014338) |
 | HarmonyOS | 原生鸿蒙版审核中 |
 | macOS | 独立安装包暂不可下载 |
 | Linux | 安装包待发布 |
 
-Android 和 Windows 下载提供已发布的 v0.1.0 安装包。Windows x64 安装程序未签名。[发布说明与 SHA-256 校验值](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [官网平台下载页](https://www.wenran.com.cn/areanetsend/#downloads)
+Windows 标准安装包未签名。测试签名版在同一个 v0.1.0 安装包上加签了项目的 Authenticode 自签 Debug 证书，Windows 默认不信任该证书。[发布说明与 SHA-256 校验值](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [官网平台下载页](https://www.wenran.com.cn/areanetsend/#downloads)
 
 ## 第一次传文件
 

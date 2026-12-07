@@ -9,13 +9,13 @@ Send files, folders, photos, videos, text, and links between phones, tablets, an
 | Platform | Download or availability |
 | --- | --- |
 | Android | [Download the APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-android.apk) |
-| Windows x64 | [Download the installer](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-windows-x64.exe) |
+| Windows x64 | [Standard installer](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-windows-x64.exe) · [Test-signed installer](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-windows-x64-test-signed.exe) |
 | iPhone and iPad | [Install from the App Store](https://apps.apple.com/app/id6831014338) |
 | HarmonyOS | Native app under review |
 | macOS | Standalone installer currently unavailable |
 | Linux | Package pending release |
 
-The Android and Windows downloads are the original v0.1.0 installers. The Windows x64 installer is unsigned. [Release notes and SHA-256 checksums](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
+The standard Windows installer is unsigned. The test-signed download contains the same v0.1.0 installer with an Authenticode signature from the project's self-signed Debug certificate. Windows does not trust this certificate by default. [Release notes and SHA-256 checksums](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
 
 ## Send your first file
 
