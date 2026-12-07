@@ -13,9 +13,11 @@
 | iPhone 和 iPad | [从 App Store 安装](https://apps.apple.com/app/id6831014338) |
 | HarmonyOS | 原生鸿蒙版审核中 |
 | macOS | 独立安装包暂不可下载 |
-| Linux | 安装包待发布 |
+| Linux x64 | [下载 Debian 安装包（.deb）](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-linux-x64.deb) |
 
 Windows 标准安装包未签名。测试签名版在同一个 v0.1.0 安装包上加签了项目的 Authenticode 自签 Debug 证书，Windows 默认不信任该证书。[发布说明与 SHA-256 校验值](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [官网平台下载页](https://www.wenran.com.cn/areanetsend/#downloads)
+
+Linux 安装包由 r106 构建，适用于带 WebKitGTK 4.1 的 Debian 12 x86-64。在下载目录运行 `sudo apt install ./areanetsend-linux-x64.deb` 即可安装应用及依赖。
 
 ## 第一次传文件
 

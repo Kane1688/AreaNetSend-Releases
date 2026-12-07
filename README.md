@@ -13,9 +13,11 @@ Send files, folders, photos, videos, text, and links between phones, tablets, an
 | iPhone and iPad | [Install from the App Store](https://apps.apple.com/app/id6831014338) |
 | HarmonyOS | Native app under review |
 | macOS | Standalone installer currently unavailable |
-| Linux | Package pending release |
+| Linux x64 | [Download the Debian package (.deb)](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-linux-x64.deb) |
 
 The standard Windows installer is unsigned. The test-signed download contains the same v0.1.0 installer with an Authenticode signature from the project's self-signed Debug certificate. Windows does not trust this certificate by default. [Release notes and SHA-256 checksums](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
+
+The Linux package was built from r106 for Debian 12 x86-64 with WebKitGTK 4.1. From the download directory, run `sudo apt install ./areanetsend-linux-x64.deb` to install the application and its dependencies.
 
 ## Send your first file
 
