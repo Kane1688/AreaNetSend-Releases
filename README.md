@@ -27,4 +27,4 @@ On Debian 12 x64, install the package with `sudo apt install ./AreaNet-Transfer-
 
 Verify each installer using the SHA-256 digest beside its GitHub asset.
 
-[Latest retest) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
+[Latest release and SHA-256 digests](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
