@@ -17,12 +17,12 @@
 | 平台 | 下载或发布状态 |
 | --- | --- |
 | **原生鸿蒙（HarmonyOS）** | 应用市场审核中 |
-| Android | [下载 APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-android.apk) |
+| Android | [下载 APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-android.apk) |
 | iOS / iPadOS | [在 iPhone 或 iPad 上从 App Store 安装](https://apps.apple.com/app/id6831014338) |
-| Windows x64 | [标准安装包（未签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-windows-x64.exe) · [测试签名安装包（自签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-windows-x64-test-signed.exe) |
+| Windows x64 | [标准安装包（未签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) · [测试签名安装包（自签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-windows-x64-test-signed.exe) |
 | macOS | 暂未提供独立安装包 |
-| Linux x64 | [下载 Debian 12 安装包（.deb）](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-linux-x64.deb) |
+| Linux x64 | [下载 Debian 12 安装包（.deb）](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-linux-x64.deb) |
 
 GitHub 上的 Android v0.1.0 可通过系统热点互传。应用内开启热点、扫码加入热点或打开传输网页，以及相册「已发送」标记，是后续 Android 开发版加入的功能。
 
-[发布说明与 SHA-256 校验值](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [官网平台下载页](https://www.wenran.com.cn/areanetsend/#downloads)
+[最新发布与 SHA-256 校验值](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest) · [官网平台下载页](https://www.wenran.com.cn/areanetsend/#downloads)
