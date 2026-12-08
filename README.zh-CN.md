@@ -19,11 +19,11 @@
 | **原生鸿蒙（HarmonyOS）** | 应用市场审核中 |
 | Android | [下载 APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-android.apk) |
 | iOS / iPadOS | [在 iPhone 或 iPad 上从 App Store 安装](https://apps.apple.com/app/id6831014338) |
-| Windows x64 | [标准安装包（未签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) · [测试签名安装包（自签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/AreaNet-Transfer-windows-x64-test-signed.exe) |
+| Windows x64 | [标准安装包（未签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) |
 | macOS | 暂未提供独立安装包 |
 | Linux x64 | [下载 Debian 12 安装包（.deb）](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-linux-x64.deb) |
 
-在 Debian 12 x64 上，下载后运行 `sudo apt install ./AreaNet-Transfer-linux-x64.deb` 安装。Windows 默认不信任 v0.1.0 测试安装包使用的自签证书。
+在 Debian 12 x64 上，下载后运行 `sudo apt install ./AreaNet-Transfer-linux-x64.deb` 安装。
 
 请用 GitHub 安装包附件旁的 SHA-256 核验下载文件。
 
