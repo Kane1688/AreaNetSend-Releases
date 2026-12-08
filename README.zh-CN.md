@@ -25,6 +25,6 @@
 
 在 Debian 12 x64 上，下载后运行 `sudo apt install ./AreaNet-Transfer-linux-x64.deb` 安装。Windows 默认不信任 v0.1.0 测试安装包使用的自签证书。
 
-请用 GitHub 安装包附件旁的 SHA-256 核验下载文件。v0.1.0 的独立校验附件记录首次发布的文件名。
+请用 GitHub 安装包附件旁的 SHA-256 核验下载文件。
 
 [最新发布与 SHA-256 校验值](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest) · [官网平台下载页](https://www.wenran.com.cn/areanetsend/#downloads)
