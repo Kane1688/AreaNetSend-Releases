@@ -17,12 +17,12 @@ AreaNet Transfer lets phones, tablets, and computers share photos, videos, docum
 | Platform | Download or availability |
 | --- | --- |
 | **HarmonyOS (native)** | App store review in progress |
-| Android | [Download the APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-android.apk) |
+| Android | [Download the APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-android.apk) |
 | iOS / iPadOS | [Install on iPhone or iPad from the App Store](https://apps.apple.com/app/id6831014338) |
-| Windows x64 | [Standard installer (unsigned)](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/areanetsend-windows-x64.exe) · [Test-signed installer (self-signed certificate)](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-windows-x64-test-signed.exe) |
+| Windows x64 | [Standard installer (unsigned)](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) · [Test-signed installer (self-signed certificate)](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-windows-x64-test-signed.exe) |
 | macOS | Standalone installer currently unavailable |
-| Linux x64 | [Download the Debian 12 package (.deb)](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/areanetsend-linux-x64.deb) |
+| Linux x64 | [Download the Debian 12 package (.deb)](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-linux-x64.deb) |
 
 The Android v0.1.0 APK on GitHub works with a hotspot enabled in system settings. Browser transfer QR codes, the two-code in-app hotspot flow, and **Sent** labels in the Android photo picker are available in a later development build.
 
-[Release notes and SHA-256 checksums](https://github.com/Kane1688/AreaNetSend-Releases/releases/tag/v0.1.0) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
+[Latest release and SHA-256 digests](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
