@@ -19,12 +19,12 @@ AreaNet Transfer lets phones, tablets, and computers share photos, videos, docum
 | **HarmonyOS (native)** | App store review in progress |
 | Android | [Download the APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-android.apk) |
 | iOS / iPadOS | [Install on iPhone or iPad from the App Store](https://apps.apple.com/app/id6831014338) |
-| Windows x64 | [Standard installer (unsigned)](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) · [Test-signed installer (self-signed certificate)](https://github.com/Kane1688/AreaNetSend-Releases/releases/download/v0.1.0/AreaNet-Transfer-windows-x64-test-signed.exe) |
+| Windows x64 | [Standard installer (unsigned)](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) |
 | macOS | Standalone installer currently unavailable |
 | Linux x64 | [Download the Debian 12 package (.deb)](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-linux-x64.deb) |
 
-On Debian 12 x64, install the package with `sudo apt install ./AreaNet-Transfer-linux-x64.deb`. Windows does not trust the v0.1.0 test installer’s self-signed certificate by default.
+On Debian 12 x64, install the package with `sudo apt install ./AreaNet-Transfer-linux-x64.deb`.
 
 Verify each installer using the SHA-256 digest beside its GitHub asset.
 
-[Latest release and SHA-256 digests](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
+[Latest retest) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
