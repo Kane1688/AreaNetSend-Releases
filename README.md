@@ -25,6 +25,6 @@ AreaNet Transfer lets phones, tablets, and computers share photos, videos, docum
 
 On Debian 12 x64, install the package with `sudo apt install ./AreaNet-Transfer-linux-x64.deb`. Windows does not trust the v0.1.0 test installer’s self-signed certificate by default.
 
-Verify each installer using the SHA-256 digest beside its GitHub asset. The standalone v0.1.0 checksum files record the original filenames.
+Verify each installer using the SHA-256 digest beside its GitHub asset.
 
 [Latest release and SHA-256 digests](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest) · [Official download page](https://www.wenran.com.cn/areanetsend/#downloads)
