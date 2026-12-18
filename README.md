@@ -16,7 +16,7 @@ AreaNet Transfer lets phones, tablets, and computers share photos, videos, docum
 
 | Platform | Download or availability |
 | --- | --- |
-| **HarmonyOS (native)** | App store review in progress |
+| **HarmonyOS (native)** | [Install from HUAWEI AppGallery](https://appgallery.huawei.com/app/detail?id=com.wenran.areanetsendohos) |
 | Android | [Download the APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-android.apk) |
 | iOS / iPadOS | [Install on iPhone or iPad from the App Store](https://apps.apple.com/app/id6831014338) |
 | Windows x64 | [Standard installer (unsigned)](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) |

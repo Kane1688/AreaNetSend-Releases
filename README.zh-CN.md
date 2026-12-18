@@ -16,7 +16,7 @@
 
 | 平台 | 下载或发布状态 |
 | --- | --- |
-| **原生鸿蒙（HarmonyOS）** | 应用市场审核中 |
+| **原生鸿蒙（HarmonyOS）** | [从华为应用市场安装](https://appgallery.huawei.com/app/detail?id=com.wenran.areanetsendohos) |
 | Android | [下载 APK](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-android.apk) |
 | iOS / iPadOS | [在 iPhone 或 iPad 上从 App Store 安装](https://apps.apple.com/app/id6831014338) |
 | Windows x64 | [标准安装包（未签名）](https://github.com/Kane1688/AreaNetSend-Releases/releases/latest/download/AreaNet-Transfer-windows-x64.exe) |
